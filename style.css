@@ -108,3 +108,16 @@ html:not(.js) .resp>div{grid-area:auto;margin-bottom:32px}
 .c-glass img{object-position:42% 50%}.c-lara img{object-position:50% 0}
 @media(min-width:521px) and (max-width:900px){.conds .c-soleil-de-quebec,.conds .c-jk-jardins{grid-column:auto}.conds li:not(.semfoto){min-height:380px}}
 .conds.nomes{grid-template:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));grid-auto-rows:auto}.conds.nomes li.semfoto{grid-area:auto;min-height:0}.conds.nomes h3{font-size:1.2rem}
+/* Blog */
+.posts{margin-top:36px;border-top:1px solid #b3cad0}.capa+.sec .posts{margin-top:0;border-top:0}.posts li{border-bottom:1px solid #b3cad0}
+.posts a{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px 40px;padding:30px 0;text-decoration:none}.capa+.sec .posts li:first-child a{padding-top:0}
+.posts .tema{color:var(--link)}.posts h2{font-size:clamp(1.4rem,2.3vw,1.9rem);line-height:1.2}.posts h3{font-size:1.3rem}.posts div p{margin-top:8px;color:var(--suave)}
+.posts a:hover :is(h2,h3){text-decoration:underline;text-decoration-color:var(--ambar);text-decoration-thickness:3px}
+.todos{margin-top:28px}
+.capa.artigo h1{max-width:22ch;font-size:clamp(2rem,4vw,3.4rem)}.capa .volta{margin:0 0 18px;font-size:1rem}.capa .meta{font-size:1rem}
+.texto{max-width:720px}.texto>*+*{margin-top:18px}.texto h2{font-size:clamp(1.45rem,2.4vw,1.8rem);line-height:1.2;margin-top:48px}
+.texto ul,.texto ol{display:grid;gap:12px;padding-left:24px}.texto ul{list-style:disc}.texto ol{list-style:decimal}.texto li::marker{color:var(--link)}.texto a{color:var(--link)}
+.texto table{width:100%;border-collapse:collapse}.texto th,.texto td{font-weight:500;text-align:left;padding:12px 0;border-bottom:1px solid var(--linha)}.texto td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.texto tr:last-child>*{border-bottom:2px solid var(--tinta)}
+.texto .nota{margin-top:56px;padding-top:20px;border-top:1px solid var(--linha)}
+@media(max-width:700px){.posts a{grid-template-columns:minmax(0,1fr);padding:24px 0}}
+@media(max-width:400px){nav{gap:20px}}
