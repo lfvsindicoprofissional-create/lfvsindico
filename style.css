@@ -125,4 +125,4 @@ html:not(.js) .resp>div{grid-area:auto;margin-bottom:32px}
 @media(min-width:901px){.conds:not(.nomes){grid-template-rows:260px 260px 380px 380px}.conds .c-jk-jardins,.conds .c-lar-londres{grid-column:span 5}.conds .c-glass,.conds .c-alpha-club{grid-column:span 7}}
 @media(max-width:900px){.conds .c-soleil-de-quebec{grid-column:1/-1}}
 @media(max-width:520px){.conds{grid-auto-flow:dense}.conds .c-alpha-club{grid-column:1/-1}}
-.c-alpha-club img{object-position:60% 40%}
+.c-alpha-club img{object-position:60% 45%}
