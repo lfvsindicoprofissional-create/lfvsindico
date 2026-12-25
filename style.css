@@ -121,7 +121,8 @@ html:not(.js) .resp>div{grid-area:auto;margin-bottom:32px}
 .texto .nota{margin-top:56px;padding-top:20px;border-top:1px solid var(--linha)}
 @media(max-width:700px){.posts a{grid-template-columns:minmax(0,1fr);padding:24px 0}}
 @media(max-width:400px){nav{gap:20px}}
-/* Oito condominios */
-@media(min-width:901px){.conds:not(.nomes){grid-template-rows:260px 260px 380px 380px}.conds .c-alpha-club{grid-column:span 7}.conds .c-colinas-do-horto{grid-column:span 5}}
-@media(max-width:520px){.conds .c-alpha-club,.conds .c-colinas-do-horto{grid-column:1/-1}}
-.c-alpha-club img{object-position:60% 45%}
+/* Nove condominios */
+@media(min-width:901px){.conds:not(.nomes){grid-template-rows:260px 260px 380px 380px}.conds .c-alpha-club,.conds .c-colinas-do-horto,.conds .c-reserva-do-horto{grid-column:span 4}}
+@media(max-width:900px){.conds .c-soleil-de-quebec{grid-column:1/-1}}
+@media(max-width:520px){.conds .c-alpha-club,.conds .c-colinas-do-horto,.conds .c-reserva-do-horto{grid-column:1/-1}}
+.c-alpha-club img{object-position:60% 45%}.c-reserva-do-horto img{object-position:45% 50%}
